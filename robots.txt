@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://caremom-baby-nutrition1.netlify.app/sitemap.xml
